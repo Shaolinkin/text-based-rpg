@@ -1,14 +1,14 @@
 from .entity import Entity
 
 class Player(Entity):
-    def __init__(self, name, character_class):
+    def __init__(self, name, role):
         super().__init__(
             name,
-            character_class.health,
-            character_class.attack,
-            character_class.defence
+            role.health,
+            role.attack,
+            role.defence
         )
 
-        self.character_class = character_class
+        self.role = role
         self.level = 1
         self.experience = 0
